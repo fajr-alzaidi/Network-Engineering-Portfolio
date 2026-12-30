@@ -1,15 +1,32 @@
 # Network Engineering Portfolio
 
-Hands-on Cisco Packet Tracer labs demonstrating practical networking skills, network configuration, and troubleshooting.
+A hands-on networking portfolio featuring Cisco Packet Tracer labs and projects focused on network configuration, security, troubleshooting, and enterprise network design.
 
-## Network Skills
+## Technical Skills
 
-- Network Fundamentals
-- VLANs and Trunking
-- Inter-VLAN Routing
-- DHCP Configuration
+- Network Fundamentals (OSI, TCP/IP, IPv4, Subnetting)
+- Switching (VLANs, Trunking, STP, EtherChannel)
+- Routing (Static Routing, Inter-VLAN Routing, OSPF)
+- Network Services (DHCP, DNS, NAT/PAT)
+- Network Security (ACLs, SSH, Port Security)
 - Network Troubleshooting
-- Network Security
+
+## Featured Project
+
+### Enterprise Network Project
+
+Designed and implemented a small enterprise network using Cisco Packet Tracer.
+
+Includes:
+- Head Office and Branch connectivity
+- Multiple VLANs and Inter-VLAN Routing
+- DHCP, OSPF, and NAT/PAT
+- Guest Wi-Fi isolation using ACLs
+- Internal Web Server and DNS
+- VoIP, Network Printer, and SSH
+- STP, EtherChannel, and Port Security
+
+[View Enterprise Network Project](07-Enterprise-Network-Project/)
 
 ## Projects & Labs
 
@@ -24,14 +41,16 @@ Hands-on Cisco Packet Tracer labs demonstrating practical networking skills, net
 ## Tools
 
 - Cisco Packet Tracer
-- Git & GitHub
+- Git
+- GitHub
 
 ## Lab Documentation
 
-Each lab includes:
-- Objective
+Each practical lab includes:
+- Lab objective
 - Network topology
-- Configuration screenshots
-- Connectivity verification
-- Packet Tracer project file (.pkt)
+- Device configurations
+- Screenshots and test results
+- Troubleshooting steps where applicable
+- Cisco Packet Tracer project file (.pkt)
 
